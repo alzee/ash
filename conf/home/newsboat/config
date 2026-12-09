@@ -1,0 +1,14 @@
+use-proxy yes
+proxy s:1080
+proxy-type socks5h
+
+#unbind-key J
+#unbind-key K
+#unbind-key j
+#unbind-key k
+
+bind-key j next
+bind-key k prev
+bind-key J next-feed
+bind-key K prev-feed
+bind-key o open
