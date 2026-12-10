@@ -12,3 +12,7 @@ bind-key k prev
 bind-key J next-feed
 bind-key K prev-feed
 bind-key o open
+bind-key 0 open-in-browser-and-mark-read
+bind-key u quit
+
+browser "chromium-browser %u 2>/dev/null"

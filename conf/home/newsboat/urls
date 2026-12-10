@@ -1,10 +1,22 @@
 http://news.ycombinator.com/rss
 https://lobste.rs/rss
 http://rss.slashdot.org/Slashdot/slashdot
-http://www.technologyreview.com/rss/rss.aspx
 http://www.solidot.org/index.rss
-http://www.nytimes.com/services/xml/rss/nyt/HomePage.xml
-http://online.wsj.com/xml/rss/3_7014.xml
+
+https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US "Reuters: all"
+
+https://feeds.content.dowjones.io/public/rss/RSSWSJD "WSJ: Technology"
+https://feeds.content.dowjones.io/public/rss/RSSWorldNews "WSJ: World"
+https://feeds.content.dowjones.io/public/rss/socialeconomyfeed "WSJ: Economy"
+
+https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml "NYT: Top Stories"
+https://rss.nytimes.com/services/xml/rss/nyt/World.xml "NYT: World"
+https://rss.nytimes.com/services/xml/rss/nyt/US.xml "NYT: US"
+https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml "NYT: Technology"
+https://rss.nytimes.com/services/xml/rss/nyt/Business.xml "NYT: Business"
+https://rss.nytimes.com/services/xml/rss/nyt/Science.xml "NYT: Science"
+https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/topic/destination/china/rss.xml
+
 http://newsrss.bbc.co.uk/rss/newsonline_world_edition/technology/rss.xml
-http://topics.nytimes.com/top/news/international/countriesandterritories/china/?rss=1
+
 http://www.ruanyifeng.com/blog/atom.xml
