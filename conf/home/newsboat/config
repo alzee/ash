@@ -2,15 +2,10 @@ use-proxy yes
 proxy s:1080
 proxy-type socks5h
 
-refresh-on-startup yes
+#refresh-on-startup yes
 reload-threads 5
 auto-reload yes
 reload-time 30
-
-#unbind-key J
-#unbind-key K
-#unbind-key j
-#unbind-key k
 
 bind-key j next
 bind-key k prev
@@ -19,5 +14,11 @@ bind-key K prev-feed
 bind-key o open
 bind-key 0 open-in-browser-and-mark-read
 bind-key u quit
+bind-key ^f pagedown
+bind-key f pagedown
+bind-key ^b pageup
+bind gg feedlist,articlelist,article home
+bind-key G end
+
 
 browser "chromium-browser %u 2>/dev/null"
