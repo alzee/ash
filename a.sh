@@ -264,6 +264,7 @@ default_pool(){
 
 add_firewall_rules(){
     if [ "$distro" = debian ]; then
+        sudo apt install -y ufw
         sudo ufw allow ssh
         sudo ufw allow http
         sudo ufw allow 443/tcp
