@@ -48,7 +48,7 @@ echo "current_user: $current_user" >> ash/init_user
 echo "pwd: $PWD" >> ash/init_user
 
 # testing repo
-ash/a.sh -R
+#ash/a.sh -R
 
 # firewall rules
 ash/a.sh -F
