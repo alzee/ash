@@ -6,6 +6,8 @@ limit = 30
 [feeds.nintendo-hk]
 title = "TOPICS - Nintendo HK"
 url = "https://www.nintendo.com/hk/topics"
+page_url = "https://www.nintendo.com/hk/topics?p={page}"
+pages = 2
 description = "TOPICS - Nintendo HK"
 type = "html"
 limit = 48
