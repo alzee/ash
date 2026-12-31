@@ -8,7 +8,7 @@ title = "TOPICS - Nintendo HK"
 url = "https://www.nintendo.com/hk/topics"
 description = "TOPICS - Nintendo HK"
 type = "html"
-limit = 20
+limit = 48
 
 [feeds.nintendo-hk.headers]
 Accept-Language = "en-US,en;q=0.9"
