@@ -1,0 +1,41 @@
+[defaults]
+user_agent = "feez/0.1 (+https://github.com/you/feez)"
+timeout = 15
+limit = 30
+
+[feeds.nintendo-hk]
+title = "TOPICS - Nintendo HK"
+url = "https://www.nintendo.com/hk/topics"
+description = "TOPICS - Nintendo HK"
+type = "html"
+limit = 20
+
+[feeds.nintendo-hk.headers]
+Accept-Language = "en-US,en;q=0.9"
+
+[feeds.nintendo-hk.selectors]
+item = ".topics-listContent .ncmn-softUnit"
+title = ".ncmn-softUnit__name"
+link = "a.ncmn-u-linkbox"
+summary = ""
+date = ".ncmn-softUnit__status .ncmn-softUnit__release"
+author = ""
+
+# 
+[feeds.sales-nintendo-hk]
+title = "Sales - Nintendo HK"
+url = "https://store.nintendo.com.hk/digital-games/current-offers"
+description = "Sales - Nintendo HK"
+type = "html"
+limit = 96
+
+[feeds.sales-nintendo-hk.headers]
+Accept-Language = "en-US,en;q=0.9"
+
+[feeds.sales-nintendo-hk.selectors]
+item = ".product-items .product-item"
+title = ".product.details a.product-item-link"
+link = ".product.details a.product-item-link"
+summary = ".product.details .price-box .special-price .price"
+date = ""
+author = ""
