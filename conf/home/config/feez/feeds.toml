@@ -24,7 +24,7 @@ author = ""
 # 
 [feeds.sales-nintendo-hk]
 title = "Sales - Nintendo HK"
-url = "https://store.nintendo.com.hk/digital-games/current-offers"
+url = "https://store.nintendo.com.hk/digital-games/current-offers?product_list_limit=24"
 description = "Sales - Nintendo HK"
 type = "html"
 limit = 96
